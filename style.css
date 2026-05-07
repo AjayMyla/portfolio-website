@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    font-size: 40px;
+}
+
+header p{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+section{
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#about img{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 20px 0;
+    object-fit: cover;
+    border: 4px solid #222;
+}
+
+#skills ul{
+    list-style: none;
+}
+
+#skills li{
+    background: #222;
+    color: white;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.project-card{
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#resume a{
+    text-decoration: none;
+    background: #222;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+#contact p{
+    margin: 10px 0;
+}
+
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
